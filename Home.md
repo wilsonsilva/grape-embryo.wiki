@@ -3,6 +3,7 @@ Welcome to the grape-embryo wiki!
 # Roadmap
 
 - [x] Separate business logic from delivery mechanism (web)
+- [ ] Separate object validation from domain objects
 - [ ] Use the Repository Pattern for database abstraction
 - [ ] Use memory database for tests
 - [ ] Remove dependency on Active Record
